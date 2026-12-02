@@ -1,0 +1,13 @@
+# Default repository owner
+*                  @DanielAmanyi
+
+# Application ownership
+/payments/         @DanielAmanyi
+/orders/           @DanielAmanyi
+/identity/         @DanielAmanyi
+
+# Infrastructure ownership
+/infrastructure/   @DanielAmanyi
+
+# Protect pipeline and ownership configuration
+/.github/          @DanielAmanyi
